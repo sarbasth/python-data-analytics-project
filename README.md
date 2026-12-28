@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Python for Data Analytics - Full Course
 
 Data Nerds! This repo contains all the notebooks needed to follow along my free course: [Python for Data Analytics](https://lukebarousse.com/python)
